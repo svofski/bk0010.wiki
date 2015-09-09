@@ -7,8 +7,8 @@ _At least remotely_
   * [POP-11](http://shimizu-lab.dt.u-tokai.ac.jp/pop11.html) PDP-11 compatible computer designed in SFL
 
 ## Software
-  * [BK Back to Life!](http://code.google.com/p/bkbtl/) open source БК emulator project
-  * [УК-НЦ Back to Life!](http://code.google.com/p/ukncbtl/) open source УК-НЦ emulator project
+  * [BK Back to Life!](https://github.com/nzeemin/bkbtl) open source БК emulator project
+  * [УК-НЦ Back to Life!](https://github.com/nzeemin/ukncbtl) open source УК-НЦ emulator project
   * [SIMH](http://simh.trailing-edge.com/) is SIMH
   * [µCode for the 11/44](http://www.j-hoppe.de/PDP-11/PDP11GUI/11_44_muCode/11_44_mucode.html) PDP-11/44 CPU microcode viewer
 
