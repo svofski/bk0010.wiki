@@ -8,12 +8,12 @@
 ## English Pages
  - [[Getting Started|GettingStarted]]
  - [[Keyboard Mapping|KeyboardMapping]]
- - [[Memory Management|MemoryManagement]]
+ - [[Memory Management|Memory_Management]]
  - [[PCC Compiler Limitations| PCC_Limitations]]
  - [[Reference Sources|ReferenceSources]]
  - [[Revision Log|RevisionLog]]
  - [[Schematics]]
  - [[Scratchpad]]
  - [[Timer]]
- - STOP
- - Neighbour projects
+ - [[STOP Key|STOP]]
+ - [[Neighbour projects|NeighbourProjects]]
