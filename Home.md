@@ -1,19 +1,19 @@
 # BK-0010 FPGA Wiki
 
 ## Русские страницы
- - С чего начать
- - KeyboardMapping
- - STOP
+ - [[С чего начать | ru_GettingStarted]]
+ - [[Клавиатурная раскладка | ru_KeyboardMapping]]
+ - [[Клавиша STOP | ru_STOP]]
 
 ## English Pages
- - Getting Started
- - Keyboard Mapping
- - Memory Management
- - PCC Limitations
- - Reference Sources
- - Revision Log
- - Schematics
- - Scratchpad
- - Timer
+ - [[Getting Started|GettingStarted]]
+ - [[Keyboard Mapping|KeyboardMapping]]
+ - [[Memory Management|MemoryManagement]]
+ - [[PCC Compiler Limitations| PCC_Limitations]]
+ - [[Reference Sources|ReferenceSources]]
+ - [[Revision Log|RevisionLog]]
+ - [[Schematics]]
+ - [[Scratchpad]]
+ - [[Timer]]
  - STOP
  - Neighbour projects
