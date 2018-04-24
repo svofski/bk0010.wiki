@@ -1,10 +1,11 @@
 ## CPU Modes
 CPU mode is exposed on `psw` lines bits `[15:14]`, but cannot be seen by software.
-|psw`[15:14`]| |
-|:-----------|:|
-|1 1         | User Mode|
-|0 0         | Kernel Mode|
-
+```
+ |psw`[15:14`]| |
+ |:-----------|:|
+ |1 1         | User Mode|
+ |0 0         | Kernel Mode|
+```
 `psw` bits `[13:12]` contain previous mode. In the current arrangement, previous mode is always a user mode because only a kernel mode command MFPI makes use of this. MPFI is fully functional and can be used to retrieve usermode memory and uSP.
 
 CPU has a copy of SP for each mode: uSP and kSP. All other registers are shared.
@@ -17,11 +18,11 @@ The Kernel-key is `ScrollLock` and it is used to invoke the BIN loader. Kernel m
 
 ## Memory Management Control Register (MMUCTL)
 **177700** Only accessible in kernel mode (0)
-
+```
 | 15 | .. | 3|2|1|0|
 |:---|:---|:-|:|:|:|
 |     |    | current\_cpumode |cpumode\_req|mmu\_enabled|shadow mode|
-
+```
   * `current_cpumode` must always read as 0 since this register is only accessible in K-mode
   * `cpumode_req` to switch to usermode, set this bit to "1" and execute RTI/RTT
   * `mmu_enabled` 0: mapping disabled, lower 64K of physical memory are used; 1: mapping enabled
